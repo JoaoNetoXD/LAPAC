@@ -141,7 +141,7 @@ window.LAPAC = {
     "status": "aberto",
     "titulo": "Processo Seletivo 2027",
     "previsao": "Inscrições de 15 a 29 de dezembro de 2026",
-    "linkInscricao": "https://docs.google.com/forms/d/e/1FAIpQLSccgSvoBVbY-7e8mozBkiJ5N8cI2eYCUXQSa-oDKoJ82txT1w/viewform",
+    "linkInscricao": "https://docs.google.com/forms/d/1qYErq55BxjO8JdSi44wF8DCCNvLMOlnsWxPdvssqT9g/viewform",
     "edital": "docs/edital-processo-seletivo-2027.pdf",
     "resultado": "",
     "etapas": [
@@ -153,17 +153,12 @@ window.LAPAC = {
       {
         "titulo": "Inscrição",
         "data": "15 a 29/12/2026",
-        "texto": "Formulário no Google Forms com histórico escolar do SIGAA e carta de recomendação (Anexo I), em PDF."
+        "texto": "Formulário no Google Forms com histórico e carta de recomendação (Anexo I), em PDF. A lista de convocados para a próxima etapa sai aqui no site em 05/01/2027."
       },
       {
-        "titulo": "Questionário avaliativo",
-        "data": "Junto com a inscrição",
-        "texto": "Questões básicas de Patologia Clínica e Análises Clínicas Veterinárias. Com a inscrição, define quem vai para a entrevista (até 1,5 vez o número de vagas)."
-      },
-      {
-        "titulo": "Entrevista",
+        "titulo": "Questionário e entrevista",
         "data": "08 e 09/01/2027",
-        "texto": "Individual, pelo Google Meet, com até 30 minutos. A lista de convocados, com data e horário, sai aqui no site em 05/01/2027."
+        "texto": "Questionário avaliativo com questões básicas de Patologia Clínica e Análises Clínicas Veterinárias, junto com a entrevista individual pelo Google Meet, com até 30 minutos. Data e horário de cada candidato saem na lista de convocados."
       },
       {
         "titulo": "Resultado",
@@ -178,9 +173,9 @@ window.LAPAC = {
     ],
     "requisitos": [
       "Estar matriculado(a) em Medicina Veterinária na UFPI (CCA), entre o 5º e o 9º período",
-      "Ter sido aprovado(a) em Patologia Clínica Veterinária ou cursá-la pela 1ª vez em 2027.1",
+      "Ter sido aprovado(a) em Patologia Clínica Veterinária ou estar cursando a disciplina pela primeira vez em 2027.1, sem reprovação anterior",
       "Ter disponibilidade média de 6 horas semanais para as atividades da liga",
-      "Enviar histórico escolar do SIGAA e carta de recomendação (Anexo I) em PDF"
+      "Enviar histórico e carta de recomendação (Anexo I) em PDF"
     ],
     "beneficios": [
       "Certificado de horas complementares",
@@ -188,9 +183,9 @@ window.LAPAC = {
       "Participação em pesquisa, extensão e eventos científicos",
       "Contato com a rotina laboratorial"
     ],
-    "inscricaoInicio": "2026-12-15",
+    "inscricaoInicio": "",
     "inscricaoFim": "2026-12-29",
-    "resumo": "Edital nº 01/2026.2: 12 vagas imediatas e 6 de cadastro de reserva para quem cursa entre o 5º e o 9º período. Inscrições gratuitas de 15 a 29 de dezembro de 2026, pelo formulário abaixo."
+    "resumo": "Edital nº 01/2026.2: 12 vagas imediatas e 6 de cadastro de reserva para quem cursa entre o 5º e o 9º período. Inscrições de 15 a 29 de dezembro de 2026, pelo formulário abaixo."
   },
   "orientadores": [
     {
