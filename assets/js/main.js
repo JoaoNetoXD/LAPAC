@@ -362,7 +362,13 @@
   function renderSelecao() {
     const s = D.selecao || {};
     if (s.semestre) $$(".js-semestre").forEach((el) => (el.textContent = s.semestre));
-    const st = s.status || "em-breve";
+    let st = s.status || "em-breve";
+    // "aberto" respeita o período do edital (datas AAAA-MM-DD, fim incluído)
+    const hoje = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Fortaleza" });
+    const antes = st === "aberto" && s.inscricaoInicio && hoje < s.inscricaoInicio;
+    if (st === "aberto" && s.inscricaoFim && hoje > s.inscricaoFim) st = "encerrado";
+    const lead = $(".selection__lead");
+    if (lead && s.resumo) lead.textContent = s.resumo;
     const statusEl = $('[data-render="selecao-status"]');
     if (statusEl) {
       // selo só quando diz algo que o botão não diz (ex.: resultado disponível)
@@ -371,7 +377,8 @@
     const acoes = $('[data-render="selecao-acoes"]');
     if (acoes) {
       const b = [];
-      if (st === "aberto" && s.linkInscricao) b.push(`<a class="btn btn--gold" href="${safeUrl(s.linkInscricao)}" target="_blank" rel="noopener" data-magnetic><span>Fazer inscrição</span>${icon("arrow-right")}</a>`);
+      if (antes) b.push(`<span class="btn btn--gold is-disabled" aria-disabled="true"><span>Inscrições a partir de ${esc(s.inscricaoInicio.split("-").reverse().slice(0, 2).join("/"))}</span></span>`);
+      else if (st === "aberto" && s.linkInscricao) b.push(`<a class="btn btn--gold" href="${safeUrl(s.linkInscricao)}" target="_blank" rel="noopener" data-magnetic><span>Fazer inscrição</span>${icon("arrow-right")}</a>`);
       else b.push(`<span class="btn btn--gold is-disabled" aria-disabled="true"><span>${st === "em-breve" ? "Inscrições em breve" : "Inscrições fechadas"}</span></span>`);
       b.push(s.edital
         ? `<a class="btn btn--line" href="${safeUrl(s.edital)}" target="_blank" rel="noopener" data-magnetic>${icon("file-text")}<span>Ler edital</span></a>`
@@ -380,7 +387,7 @@
       acoes.innerHTML = b.join("");
     }
     const etapas = $('[data-render="etapas"]');
-    if (etapas) etapas.innerHTML = (s.etapas || []).map((e, i) => `<li><span class="mono">Etapa ${pad(i + 1)}</span><h3>${esc(e.titulo)}</h3><p>${esc(e.texto)}</p></li>`).join("");
+    if (etapas) etapas.innerHTML = (s.etapas || []).map((e, i) => `<li><span class="mono">Etapa ${pad(i + 1)}${e.data ? ` · ${esc(e.data)}` : ""}</span><h3>${esc(e.titulo)}</h3><p>${esc(e.texto)}</p></li>`).join("");
     const req = $('[data-render="requisitos"]');
     if (req) req.innerHTML = (s.requisitos || []).map((t) => `<li><span>${esc(t)}</span><i></i><b class="mono">Requisito</b></li>`).join("");
     const ben = $('[data-render="beneficios"]');

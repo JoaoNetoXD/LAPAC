@@ -138,45 +138,59 @@ window.LAPAC = {
   ],
   "selecao": {
     "semestre": "2027.1",
-    "status": "em-breve",
-    "titulo": "Processo Seletivo 2027.1",
-    "previsao": "Previsto para o semestre 2027.1",
-    "linkInscricao": "",
-    "edital": "",
+    "status": "aberto",
+    "titulo": "Processo Seletivo 2027",
+    "previsao": "Inscrições de 15 a 29 de dezembro de 2026",
+    "linkInscricao": "https://docs.google.com/forms/d/e/1FAIpQLSccgSvoBVbY-7e8mozBkiJ5N8cI2eYCUXQSa-oDKoJ82txT1w/viewform",
+    "edital": "docs/edital-processo-seletivo-2027.pdf",
     "resultado": "",
     "etapas": [
       {
         "titulo": "Edital",
-        "texto": "Publicação do edital com vagas, cronograma e critérios aqui no site e no Instagram."
+        "data": "10/12/2026",
+        "texto": "Publicação do edital nº 01/2026.2, com vagas, requisitos, cronograma e anexos."
       },
       {
         "titulo": "Inscrição",
-        "texto": "Preenchimento do formulário e envio dos documentos exigidos no edital."
+        "data": "15 a 29/12/2026",
+        "texto": "Formulário no Google Forms com histórico escolar do SIGAA e carta de recomendação (Anexo I), em PDF."
       },
       {
-        "titulo": "Avaliação",
-        "texto": "Etapas de avaliação definidas no edital."
+        "titulo": "Questionário avaliativo",
+        "data": "Junto com a inscrição",
+        "texto": "Questões básicas de Patologia Clínica e Análises Clínicas Veterinárias. Com a inscrição, define quem vai para a entrevista (até 1,5 vez o número de vagas)."
+      },
+      {
+        "titulo": "Entrevista",
+        "data": "08 e 09/01/2027",
+        "texto": "Individual, pelo Google Meet, com até 30 minutos. A lista de convocados, com data e horário, sai aqui no site em 05/01/2027."
       },
       {
         "titulo": "Resultado",
-        "texto": "Divulgação da lista de aprovados aqui no site e no Instagram."
+        "data": "16/01/2027",
+        "texto": "Resultado final aqui no site e no Instagram. Os aprovados confirmam o aceite (Anexo III) por e-mail até 20/01/2027."
       },
       {
         "titulo": "Integração",
-        "texto": "Início das atividades com os ligantes."
+        "data": "01/02/2027",
+        "texto": "Recepção dos novos ligantes em 23/01/2027 e início das atividades em 01/02/2027."
       }
     ],
     "requisitos": [
-      "Estar regularmente matriculado(a) no curso de Medicina Veterinária da UFPI",
-      "Cumprir os critérios de período e disciplinas definidos no edital",
-      "Ter disponibilidade para as reuniões e atividades da liga"
+      "Estar matriculado(a) em Medicina Veterinária na UFPI (CCA), entre o 5º e o 9º período",
+      "Ter sido aprovado(a) em Patologia Clínica Veterinária ou cursá-la pela 1ª vez em 2027.1",
+      "Ter disponibilidade média de 6 horas semanais para as atividades da liga",
+      "Enviar histórico escolar do SIGAA e carta de recomendação (Anexo I) em PDF"
     ],
     "beneficios": [
       "Certificado de horas complementares",
       "Capacitação teórica e prática em análises clínicas",
       "Participação em pesquisa, extensão e eventos científicos",
       "Contato com a rotina laboratorial"
-    ]
+    ],
+    "inscricaoInicio": "2026-12-15",
+    "inscricaoFim": "2026-12-29",
+    "resumo": "Edital nº 01/2026.2: 12 vagas imediatas e 6 de cadastro de reserva para quem cursa entre o 5º e o 9º período. Inscrições gratuitas de 15 a 29 de dezembro de 2026, pelo formulário abaixo."
   },
   "orientadores": [
     {
@@ -228,6 +242,11 @@ window.LAPAC = {
       "nome": "Lara Machado",
       "cargo": "Diretoria de Marketing",
       "foto": "assets/img/equipe/lara-machado.webp"
+    },
+    {
+      "nome": "Lorena Maria",
+      "cargo": "Diretoria de Marketing",
+      "foto": "assets/img/equipe/lorena-maria.webp"
     },
     {
       "nome": "Maria Clara",
@@ -326,8 +345,8 @@ window.LAPAC = {
     },
     {
       "titulo": "Edital do Processo Seletivo",
-      "descricao": "Vagas, cronograma, etapas e critérios da seleção 2027.1.",
-      "arquivo": ""
+      "descricao": "Edital nº 01/2026.2: vagas, cronograma, etapas e anexos da seleção 2027.",
+      "arquivo": "docs/edital-processo-seletivo-2027.pdf"
     }
   ]
 };
