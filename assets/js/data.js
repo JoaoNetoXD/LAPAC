@@ -140,7 +140,7 @@ window.LAPAC = {
     "semestre": "2027.1",
     "status": "aberto",
     "titulo": "Processo Seletivo 2027",
-    "previsao": "Inscrições de 15 a 29 de dezembro de 2026",
+    "previsao": "Inscrições prorrogadas até 9 de janeiro de 2027",
     "linkInscricao": "https://docs.google.com/forms/d/1qYErq55BxjO8JdSi44wF8DCCNvLMOlnsWxPdvssqT9g/viewform",
     "edital": "docs/edital-processo-seletivo-2027.pdf",
     "resultado": "",
@@ -148,22 +148,22 @@ window.LAPAC = {
       {
         "titulo": "Edital",
         "data": "10/12/2026",
-        "texto": "Publicação do edital nº 01/2026.2, com vagas, requisitos, cronograma e anexos."
+        "texto": "Publicação do edital nº 01/2026.2, com vagas, requisitos e anexos. O cronograma foi atualizado depois: valem as datas desta página."
       },
       {
         "titulo": "Inscrição",
-        "data": "15 a 29/12/2026",
-        "texto": "Formulário no Google Forms com histórico e carta de recomendação (Anexo I), em PDF. A lista de convocados para a próxima etapa sai aqui no site em 05/01/2027."
+        "data": "até 09/01/2027",
+        "texto": "Formulário no Google Forms com histórico e carta de recomendação (Anexo I), em PDF. A lista de convocados para a próxima etapa sai aqui no site em 12/01/2027."
       },
       {
         "titulo": "Questionário e entrevista",
-        "data": "08 e 09/01/2027",
+        "data": "15 e 16/01/2027",
         "texto": "Questionário avaliativo com questões básicas de Patologia Clínica e Análises Clínicas Veterinárias, junto com a entrevista individual pelo Google Meet, com até 30 minutos. Data e horário de cada candidato saem na lista de convocados."
       },
       {
         "titulo": "Resultado",
-        "data": "16/01/2027",
-        "texto": "Resultado final aqui no site e no Instagram. Os aprovados confirmam o aceite (Anexo III) por e-mail até 20/01/2027."
+        "data": "22/01/2027",
+        "texto": "Resultado final aqui no site e no Instagram. Os aprovados confirmam o aceite (Anexo III) por e-mail."
       },
       {
         "titulo": "Integração",
@@ -184,8 +184,8 @@ window.LAPAC = {
       "Contato com a rotina laboratorial"
     ],
     "inscricaoInicio": "",
-    "inscricaoFim": "2026-12-29",
-    "resumo": "Edital nº 01/2026.2: 12 vagas imediatas e 6 de cadastro de reserva para quem cursa entre o 5º e o 9º período. Inscrições de 15 a 29 de dezembro de 2026, pelo formulário abaixo."
+    "inscricaoFim": "2027-01-09",
+    "resumo": "Edital nº 01/2026.2: 12 vagas imediatas e 6 de cadastro de reserva para quem cursa entre o 5º e o 9º período. Inscrições prorrogadas até 9 de janeiro de 2027, pelo formulário abaixo."
   },
   "orientadores": [
     {
@@ -340,7 +340,7 @@ window.LAPAC = {
     },
     {
       "titulo": "Edital do Processo Seletivo",
-      "descricao": "Edital nº 01/2026.2: vagas, cronograma, etapas e anexos da seleção 2027.",
+      "descricao": "Edital nº 01/2026.2: vagas, etapas e anexos da seleção 2027. As datas atualizadas estão em Processo seletivo.",
       "arquivo": "docs/edital-processo-seletivo-2027.pdf"
     }
   ]

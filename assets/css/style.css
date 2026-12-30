@@ -548,6 +548,8 @@ body.menu-open .nav__toggle { background: var(--ouro); color: var(--roxo-950); }
 .selection__wave { position: absolute; z-index: -1; top: 0; right: 0; width: clamp(200px, 30vw, 440px); opacity: 0.35; }
 .selection-sec .h2 { color: #fff; }
 .selection-sec .h2 em { color: var(--ouro-300); }
+/* as etapas entram deslizando da direita: sem isto a página fica 20px mais larga no celular */
+.selection-sec { overflow-x: clip; }
 .selection { display: grid; gap: 56px; }
 .selection__lead { color: rgba(255,255,255,0.75); max-width: 30em; }
 .status-pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px; border-radius: 999px; background: rgba(224,168,74,0.15); color: var(--ouro-300); margin: 10px 0 16px; }
